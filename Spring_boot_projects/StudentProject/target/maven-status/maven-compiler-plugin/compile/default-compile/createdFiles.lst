@@ -1,0 +1,6 @@
+com\StudentManagement\StudentProject\controller\StudentController.class
+com\StudentManagement\StudentProject\service\StudentService.class
+com\StudentManagement\StudentProject\entity\StudentModel.class
+com\StudentManagement\StudentProject\StudentProjectApplication.class
+com\StudentManagement\StudentProject\service\ServiceHere.class
+com\StudentManagement\StudentProject\repository\StudentRepository.class
